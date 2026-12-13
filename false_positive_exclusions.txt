@@ -19,6 +19,7 @@ Linktree
 LushStories
 Memrise
 ObservableHQ
+Odysee
 PCGamer
 Rarible
 Realmeye
@@ -29,6 +30,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Strava
 TryHackMe
 Velomania
 Vero
