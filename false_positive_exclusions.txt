@@ -3,14 +3,14 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+BabyRu
+Carbonmade
 Championat
 Chatujme.cz
 Codolio
 Cracked Forum
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -32,7 +32,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Strava
 Trakt
 TryHackMe
 Velomania
