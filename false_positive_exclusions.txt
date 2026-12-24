@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -31,6 +32,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Strava
 Trakt
 TryHackMe
 Velomania
@@ -45,4 +47,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
